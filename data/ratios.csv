@@ -1,0 +1,29 @@
+code,p,metric,comparator,kind,RLD_setup,comparison_setup,comparator_over_RLD
+Kasai1152,0.015,ler,Relay-BP,point_estimate,all,all,4.400016362620163
+Kasai1152,0.015,median_ms,Relay-BP,cross_platform,B1,single CPU thread,16.046132885891232
+Kasai1152,0.015,ms_per_shot,Triage,literature_estimate,B128,Table I,1.8518124932629407
+Kasai1152,0.015,ms_per_shot,Triage,literature_estimate,B64,Table I,1.7914072320560253
+Kasai1152,0.015,ms_per_shot,Tiered,literature_estimate,B128,Table I,41.48725883889294
+Kasai1152,0.015,ms_per_shot,Tiered,literature_estimate,B64,Table I,40.13396377471152
+Kasai1152,0.015,ms_per_shot,Triage,literature_direct,B128,Table VI,1.7655084806836174
+Kasai1152,0.015,ms_per_shot,Triage,literature_direct,B64,Table VI,1.7079184161783256
+BB144,0.001,ler,Relay-BP,point_estimate,all,all,7.113129675118184
+BB144,0.001,ms_per_shot,Relay-BP,cross_platform,B64,44 workers,32.99556117565846
+BB144,0.001,ler,BP+LSD,point_estimate,all,all,336.97414688084586
+BB144,0.001,ms_per_shot,BP+LSD,cross_platform,B64,16 workers,179.88482723604844
+BB144,0.002,ler,Relay-BP,point_estimate,all,all,3.226577177786541
+BB144,0.002,ms_per_shot,Relay-BP,cross_platform,B64,44 workers,25.913480629954563
+BB144,0.002,ler,BP+LSD,point_estimate,all,all,873.7165820602504
+BB144,0.002,ms_per_shot,BP+LSD,cross_platform,B64,16 workers,226.73423844556444
+BB144,0.003,ler,Relay-BP,point_estimate,all,all,3.0503084400308307
+BB144,0.003,ms_per_shot,Relay-BP,cross_platform,B64,44 workers,17.344133946338854
+BB144,0.003,ler,BP+LSD,point_estimate,all,all,50.52511919977593
+BB144,0.003,ms_per_shot,BP+LSD,cross_platform,B64,16 workers,171.0948252997629
+BB144,0.004,ler,Relay-BP,point_estimate,all,all,6.869950943966088
+BB144,0.004,ms_per_shot,Relay-BP,cross_platform,B64,44 workers,17.40248183932554
+BB144,0.004,ler,BP+LSD,point_estimate,all,all,12.772442912151224
+BB144,0.004,ms_per_shot,BP+LSD,cross_platform,B64,16 workers,74.26557406034915
+BB144,0.005,ler,Relay-BP,point_estimate,all,all,7.049132539508161
+BB144,0.005,ms_per_shot,Relay-BP,cross_platform,B64,44 workers,4.371793610022693
+BB144,0.005,ler,BP+LSD,point_estimate,all,all,2.1425428430759847
+BB144,0.005,ms_per_shot,BP+LSD,cross_platform,B64,16 workers,12.265907602372344

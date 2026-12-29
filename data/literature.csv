@@ -1,0 +1,4 @@
+code,p,rounds,decoder,hardware,batch,type,ms_per_shot,ler,table,source
+Kasai1152,0.015,8,Triage,NVIDIA H-series,64,estimate,4.227,1.84e-10,I,https://arxiv.org/pdf/2610.40490v2#page=4
+Kasai1152,0.015,8,Tiered,CPU incl. 8-thread COPT,1,estimate,94.7,5.26e-10,I,https://arxiv.org/pdf/2610.40490v2#page=4
+Kasai1152,0.015,8,Triage,NVIDIA H-series,64,direct,4.03,,VI,https://arxiv.org/pdf/2610.40490v2#page=22
